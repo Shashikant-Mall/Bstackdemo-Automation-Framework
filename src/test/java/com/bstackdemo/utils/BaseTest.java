@@ -28,7 +28,7 @@ public class BaseTest {
 	protected Logger logger = LogManager.getLogger(getClass());
 	protected Properties p;
 		
-  @BeforeMethod(groups= {"Smoke","Functional","Negative","Data-driven"})
+  @BeforeMethod()
   @Parameters({"OS","bName"})
   public void setUp(String os,String br) throws IOException {
 	  
@@ -82,7 +82,7 @@ public class BaseTest {
 	  logger.info("Running on OS: " + os + " Browser: " + br);
   }
   
-  @AfterMethod(groups= {"Smoke","Functional","Negative","Data-driven"})
+  @AfterMethod()
   public void tearDown() {
 	  
 	  if(driver!=null) {

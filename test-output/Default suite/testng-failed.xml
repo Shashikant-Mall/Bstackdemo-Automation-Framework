@@ -3,13 +3,12 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="com.bstackdemo.tests.TC01_LoginWithValidCredentials">
+      <class name="com.bstackdemo.tests.TC05_AddMultipleItemToCart">
         <methods>
           <include name="setUp"/>
-          <include name="tearDown"/>
-          <include name="testLoginWithValidCredentials"/>
+          <include name="testAddMultipleItemToCart"/>
         </methods>
-      </class> <!-- com.bstackdemo.tests.TC01_LoginWithValidCredentials -->
+      </class> <!-- com.bstackdemo.tests.TC05_AddMultipleItemToCart -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

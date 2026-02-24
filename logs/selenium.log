@@ -1,0 +1,429 @@
+2026-02-24 17:32:37 INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Dell\eclipse-workspace\Bstackdemo-Automation_Framework\master.xml
+
+2026-02-24 17:32:44 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Browser launched and application opened
+2026-02-24 17:32:44 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Running on OS: Windows Browser: chrome
+2026-02-24 17:32:44 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Starting: TC01_LoginWithValidCredentials
+2026-02-24 17:32:44 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Open Login Page
+2026-02-24 17:32:44 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Entering username
+2026-02-24 17:32:45 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Enter Password
+2026-02-24 17:32:45 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Click Login Button
+2026-02-24 17:32:45 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Passed: TC01_LoginWithValidCredentials
+2026-02-24 17:37:27 INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Dell\eclipse-workspace\Bstackdemo-Automation_Framework\master.xml
+
+2026-02-24 17:37:32 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Browser launched and application opened
+2026-02-24 17:37:32 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Running on OS: Windows Browser: chrome
+2026-02-24 17:37:32 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Starting: TC01_LoginWithValidCredentials
+2026-02-24 17:37:32 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Open Login Page
+2026-02-24 17:37:32 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Entering username
+2026-02-24 17:37:33 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Enter Password
+2026-02-24 17:37:33 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Click Login Button
+2026-02-24 17:37:33 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Passed: TC01_LoginWithValidCredentials
+2026-02-24 17:37:37 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Browser launched and application opened
+2026-02-24 17:37:37 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Running on OS: Windows Browser: chrome
+2026-02-24 17:37:37 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Starting: TC02_LoginWithInvalidCredentials
+2026-02-24 17:37:37 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Open Login Page
+2026-02-24 17:37:37 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Enter invalid username
+2026-02-24 17:37:48 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Enter password
+2026-02-24 17:37:48 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Click on Login Button
+2026-02-24 17:37:48 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Passed: TC02_LoginWithInvalidCredentials
+2026-02-24 17:37:52 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Browser launched and application opened
+2026-02-24 17:37:52 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Running on OS: Windows Browser: chrome
+2026-02-24 17:37:52 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Starting: TC03_LoginWithEmptyUsername
+2026-02-24 17:37:52 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Open Login Page
+2026-02-24 17:37:52 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Enter password
+2026-02-24 17:37:53 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Click on Login Button
+2026-02-24 17:37:53 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Passed: TC03_LoginWithEmptyUsername
+2026-02-24 17:37:56 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Browser launched and application opened
+2026-02-24 17:37:56 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Running on OS: Windows Browser: chrome
+2026-02-24 17:37:56 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Starting: TC04_AddSingleItemToCart
+2026-02-24 17:37:56 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Open Login Page
+2026-02-24 17:37:57 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Enter username
+2026-02-24 17:37:57 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Enter Password
+2026-02-24 17:37:57 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Click on Login button
+2026-02-24 17:37:57 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Add product
+2026-02-24 17:37:58 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Passed: TC04_AddSingleItemToCart
+2026-02-24 17:38:02 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Browser launched and application opened
+2026-02-24 17:38:02 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Running on OS: Windows Browser: chrome
+2026-02-24 17:38:02 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Starting: TC05_AddMultipleItemToCart
+2026-02-24 17:38:02 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Open Login Page
+2026-02-24 17:38:02 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Enter username 
+2026-02-24 17:38:02 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Enter password
+2026-02-24 17:38:03 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Click on Login Button
+2026-02-24 17:38:03 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Open Product Page
+2026-02-24 17:38:03 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Add Multiple products
+2026-02-24 17:38:07 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Browser launched and application opened
+2026-02-24 17:38:07 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Running on OS: Windows Browser: chrome
+2026-02-24 17:38:07 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Starting: TC07_PlaceOrderWithValidDetails
+2026-02-24 17:38:07 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Open Login Page
+2026-02-24 17:38:09 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Enter username
+2026-02-24 17:38:10 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Enter password
+2026-02-24 17:38:10 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Click on Login Button
+2026-02-24 17:38:10 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Open Product Page
+2026-02-24 17:38:10 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Add product
+2026-02-24 17:38:11 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Open Cart Page
+2026-02-24 17:38:11 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Click on Checkout
+2026-02-24 17:38:11 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Fill customer details
+2026-02-24 17:38:12 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Click on PlaceOrder
+2026-02-24 17:38:13 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Passed: TC07_PlaceOrderWithValidDetails
+2026-02-24 17:38:17 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Browser launched and application opened
+2026-02-24 17:38:17 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Running on OS: Windows Browser: chrome
+2026-02-24 17:38:17 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Staring: TC08_CheckoutFlowWithoutAddingItem
+2026-02-24 17:38:17 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Open Login Page
+2026-02-24 17:38:17 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Enter username
+2026-02-24 17:38:18 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Enter password
+2026-02-24 17:38:18 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Click on Login Button
+2026-02-24 17:38:18 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Open Cart Page
+2026-02-24 17:38:19 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Validating cart count is zero
+2026-02-24 17:38:19 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Passed: TC08_CheckoutFlowWithoutAddingItem
+2026-02-24 17:42:59 INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Dell\eclipse-workspace\Bstackdemo-Automation_Framework\master.xml
+
+2026-02-24 17:43:04 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Browser launched and application opened
+2026-02-24 17:43:04 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Running on OS: Windows Browser: chrome
+2026-02-24 17:43:04 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Starting: TC01_LoginWithValidCredentials
+2026-02-24 17:43:04 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Open Login Page
+2026-02-24 17:43:04 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Entering username
+2026-02-24 17:43:05 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Enter Password
+2026-02-24 17:43:05 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Click Login Button
+2026-02-24 17:43:05 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Passed: TC01_LoginWithValidCredentials
+2026-02-24 17:43:06 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Browser closed
+2026-02-24 17:43:10 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Browser launched and application opened
+2026-02-24 17:43:10 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Running on OS: Windows Browser: chrome
+2026-02-24 17:43:10 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Starting: TC02_LoginWithInvalidCredentials
+2026-02-24 17:43:10 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Open Login Page
+2026-02-24 17:43:10 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Enter invalid username
+2026-02-24 17:43:20 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Enter password
+2026-02-24 17:43:20 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Click on Login Button
+2026-02-24 17:43:21 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Passed: TC02_LoginWithInvalidCredentials
+2026-02-24 17:43:21 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Browser closed
+2026-02-24 17:43:25 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Browser launched and application opened
+2026-02-24 17:43:25 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Running on OS: Windows Browser: chrome
+2026-02-24 17:43:25 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Starting: TC03_LoginWithEmptyUsername
+2026-02-24 17:43:25 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Open Login Page
+2026-02-24 17:43:25 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Enter password
+2026-02-24 17:43:25 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Click on Login Button
+2026-02-24 17:43:26 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Passed: TC03_LoginWithEmptyUsername
+2026-02-24 17:43:26 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Browser closed
+2026-02-24 17:43:30 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Browser launched and application opened
+2026-02-24 17:43:30 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Running on OS: Windows Browser: chrome
+2026-02-24 17:43:30 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Starting: TC04_AddSingleItemToCart
+2026-02-24 17:43:30 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Open Login Page
+2026-02-24 17:43:30 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Enter username
+2026-02-24 17:43:31 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Enter Password
+2026-02-24 17:43:31 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Click on Login button
+2026-02-24 17:43:31 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Add product
+2026-02-24 17:43:33 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Browser closed
+2026-02-24 17:43:37 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Browser launched and application opened
+2026-02-24 17:43:37 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Running on OS: Windows Browser: chrome
+2026-02-24 17:43:37 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Starting: TC05_AddMultipleItemToCart
+2026-02-24 17:43:37 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Open Login Page
+2026-02-24 17:43:37 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Enter username 
+2026-02-24 17:43:37 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Enter password
+2026-02-24 17:43:38 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Click on Login Button
+2026-02-24 17:43:38 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Open Product Page
+2026-02-24 17:43:38 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Add Multiple products
+2026-02-24 17:43:39 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Open Cart Page
+2026-02-24 17:43:40 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Browser closed
+2026-02-24 17:43:44 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Browser launched and application opened
+2026-02-24 17:43:44 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Running on OS: Windows Browser: chrome
+2026-02-24 17:43:44 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Starting: TC07_PlaceOrderWithValidDetails
+2026-02-24 17:43:44 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Open Login Page
+2026-02-24 17:43:44 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Enter username
+2026-02-24 17:43:44 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Enter password
+2026-02-24 17:43:44 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Click on Login Button
+2026-02-24 17:43:45 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Open Product Page
+2026-02-24 17:43:45 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Add product
+2026-02-24 17:43:46 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Browser closed
+2026-02-24 17:43:50 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Browser launched and application opened
+2026-02-24 17:43:50 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Running on OS: Windows Browser: chrome
+2026-02-24 17:43:50 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Staring: TC08_CheckoutFlowWithoutAddingItem
+2026-02-24 17:43:50 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Open Login Page
+2026-02-24 17:43:50 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Enter username
+2026-02-24 17:43:51 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Enter password
+2026-02-24 17:43:51 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Click on Login Button
+2026-02-24 17:43:51 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Open Cart Page
+2026-02-24 17:43:52 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Validating cart count is zero
+2026-02-24 17:43:52 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Passed: TC08_CheckoutFlowWithoutAddingItem
+2026-02-24 17:43:52 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Browser closed
+2026-02-24 17:56:31 INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Dell\eclipse-workspace\Bstackdemo-Automation_Framework\master.xml
+
+2026-02-24 17:56:35 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Browser launched and application opened
+2026-02-24 17:56:35 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Running on OS: Windows Browser: chrome
+2026-02-24 17:56:35 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Starting: TC01_LoginWithValidCredentials
+2026-02-24 17:56:35 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Open Login Page
+2026-02-24 17:56:35 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Entering username
+2026-02-24 17:56:36 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Enter Password
+2026-02-24 17:56:36 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Click Login Button
+2026-02-24 17:56:36 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Passed: TC01_LoginWithValidCredentials
+2026-02-24 17:56:37 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Browser closed
+2026-02-24 17:56:41 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Browser launched and application opened
+2026-02-24 17:56:41 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Running on OS: Windows Browser: chrome
+2026-02-24 17:56:41 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Starting: TC02_LoginWithInvalidCredentials
+2026-02-24 17:56:41 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Open Login Page
+2026-02-24 17:56:41 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Enter invalid username
+2026-02-24 17:56:52 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Enter password
+2026-02-24 17:56:52 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Click on Login Button
+2026-02-24 17:56:52 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Passed: TC02_LoginWithInvalidCredentials
+2026-02-24 17:56:52 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Browser closed
+2026-02-24 17:56:56 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Browser launched and application opened
+2026-02-24 17:56:56 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Running on OS: Windows Browser: chrome
+2026-02-24 17:56:56 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Starting: TC03_LoginWithEmptyUsername
+2026-02-24 17:56:56 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Open Login Page
+2026-02-24 17:56:56 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Enter password
+2026-02-24 17:56:57 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Click on Login Button
+2026-02-24 17:56:57 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Passed: TC03_LoginWithEmptyUsername
+2026-02-24 17:56:57 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Browser closed
+2026-02-24 17:57:01 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Browser launched and application opened
+2026-02-24 17:57:01 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Running on OS: Windows Browser: chrome
+2026-02-24 17:57:01 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Starting: TC04_AddSingleItemToCart
+2026-02-24 17:57:01 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Open Login Page
+2026-02-24 17:57:02 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Enter username
+2026-02-24 17:57:02 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Enter Password
+2026-02-24 17:57:02 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Click on Login button
+2026-02-24 17:57:02 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Add product
+2026-02-24 17:57:03 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Passed: TC04_AddSingleItemToCart
+2026-02-24 17:57:03 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Browser closed
+2026-02-24 17:57:07 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Browser launched and application opened
+2026-02-24 17:57:07 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Running on OS: Windows Browser: chrome
+2026-02-24 17:57:07 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Starting: TC05_AddMultipleItemToCart
+2026-02-24 17:57:07 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Open Login Page
+2026-02-24 17:57:07 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Enter username 
+2026-02-24 17:57:08 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Enter password
+2026-02-24 17:57:08 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Click on Login Button
+2026-02-24 17:57:08 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Open Product Page
+2026-02-24 17:57:08 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Add Multiple products
+2026-02-24 17:57:10 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Browser closed
+2026-02-24 17:57:14 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Browser launched and application opened
+2026-02-24 17:57:14 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Running on OS: Windows Browser: chrome
+2026-02-24 17:57:14 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Starting: TC07_PlaceOrderWithValidDetails
+2026-02-24 17:57:14 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Open Login Page
+2026-02-24 17:57:14 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Enter username
+2026-02-24 17:57:14 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Enter password
+2026-02-24 17:57:15 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Click on Login Button
+2026-02-24 17:57:15 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Open Product Page
+2026-02-24 17:57:15 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Add product
+2026-02-24 17:57:15 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Open Cart Page
+2026-02-24 17:57:15 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Click on Checkout
+2026-02-24 17:57:15 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Fill customer details
+2026-02-24 17:57:16 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Click on PlaceOrder
+2026-02-24 17:57:17 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Passed: TC07_PlaceOrderWithValidDetails
+2026-02-24 17:57:17 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Browser closed
+2026-02-24 17:57:21 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Browser launched and application opened
+2026-02-24 17:57:21 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Running on OS: Windows Browser: chrome
+2026-02-24 17:57:21 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Staring: TC08_CheckoutFlowWithoutAddingItem
+2026-02-24 17:57:21 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Open Login Page
+2026-02-24 17:57:21 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Enter username
+2026-02-24 17:57:22 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Enter password
+2026-02-24 17:57:22 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Click on Login Button
+2026-02-24 17:57:22 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Open Cart Page
+2026-02-24 17:57:23 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Validating cart count is zero
+2026-02-24 17:57:23 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Passed: TC08_CheckoutFlowWithoutAddingItem
+2026-02-24 17:57:23 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Browser closed
+2026-02-24 17:58:25 INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Dell\eclipse-workspace\Bstackdemo-Automation_Framework\master.xml
+
+2026-02-24 17:58:29 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Browser launched and application opened
+2026-02-24 17:58:29 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Running on OS: Windows Browser: chrome
+2026-02-24 17:58:29 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Starting: TC01_LoginWithValidCredentials
+2026-02-24 17:58:29 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Open Login Page
+2026-02-24 17:58:29 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Entering username
+2026-02-24 17:58:30 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Enter Password
+2026-02-24 17:58:30 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Click Login Button
+2026-02-24 17:58:30 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Passed: TC01_LoginWithValidCredentials
+2026-02-24 17:58:31 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Browser closed
+2026-02-24 17:58:34 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Browser launched and application opened
+2026-02-24 17:58:34 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Running on OS: Windows Browser: chrome
+2026-02-24 17:58:34 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Starting: TC02_LoginWithInvalidCredentials
+2026-02-24 17:58:34 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Open Login Page
+2026-02-24 17:58:34 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Enter invalid username
+2026-02-24 17:58:45 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Enter password
+2026-02-24 17:58:45 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Click on Login Button
+2026-02-24 17:58:46 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Passed: TC02_LoginWithInvalidCredentials
+2026-02-24 17:58:46 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Browser closed
+2026-02-24 17:58:50 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Browser launched and application opened
+2026-02-24 17:58:50 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Running on OS: Windows Browser: chrome
+2026-02-24 17:58:50 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Starting: TC03_LoginWithEmptyUsername
+2026-02-24 17:58:50 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Open Login Page
+2026-02-24 17:58:50 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Enter password
+2026-02-24 17:58:50 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Click on Login Button
+2026-02-24 17:58:50 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Passed: TC03_LoginWithEmptyUsername
+2026-02-24 17:58:51 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Browser closed
+2026-02-24 17:58:54 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Browser launched and application opened
+2026-02-24 17:58:54 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Running on OS: Windows Browser: chrome
+2026-02-24 17:58:54 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Starting: TC04_AddSingleItemToCart
+2026-02-24 17:58:54 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Open Login Page
+2026-02-24 17:58:54 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Enter username
+2026-02-24 17:58:55 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Enter Password
+2026-02-24 17:58:55 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Click on Login button
+2026-02-24 17:58:55 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Add product
+2026-02-24 17:58:56 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Passed: TC04_AddSingleItemToCart
+2026-02-24 17:58:56 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Browser closed
+2026-02-24 17:59:00 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Browser launched and application opened
+2026-02-24 17:59:00 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Running on OS: Windows Browser: chrome
+2026-02-24 17:59:00 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Starting: TC05_AddMultipleItemToCart
+2026-02-24 17:59:00 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Open Login Page
+2026-02-24 17:59:00 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Enter username 
+2026-02-24 17:59:00 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Enter password
+2026-02-24 17:59:00 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Click on Login Button
+2026-02-24 17:59:01 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Open Product Page
+2026-02-24 17:59:01 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Add Multiple products
+2026-02-24 17:59:02 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Browser closed
+2026-02-24 17:59:06 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Browser launched and application opened
+2026-02-24 17:59:06 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Running on OS: Windows Browser: chrome
+2026-02-24 17:59:06 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Starting: TC07_PlaceOrderWithValidDetails
+2026-02-24 17:59:06 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Open Login Page
+2026-02-24 17:59:06 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Enter username
+2026-02-24 17:59:07 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Enter password
+2026-02-24 17:59:07 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Click on Login Button
+2026-02-24 17:59:07 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Open Product Page
+2026-02-24 17:59:07 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Add product
+2026-02-24 17:59:07 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Open Cart Page
+2026-02-24 17:59:09 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Browser closed
+2026-02-24 17:59:12 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Browser launched and application opened
+2026-02-24 17:59:12 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Running on OS: Windows Browser: chrome
+2026-02-24 17:59:12 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Staring: TC08_CheckoutFlowWithoutAddingItem
+2026-02-24 17:59:12 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Open Login Page
+2026-02-24 17:59:12 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Enter username
+2026-02-24 17:59:13 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Enter password
+2026-02-24 17:59:13 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Click on Login Button
+2026-02-24 17:59:13 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Open Cart Page
+2026-02-24 17:59:14 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Validating cart count is zero
+2026-02-24 17:59:14 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Passed: TC08_CheckoutFlowWithoutAddingItem
+2026-02-24 17:59:15 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Browser closed
+2026-02-24 18:00:38 INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Dell\eclipse-workspace\Bstackdemo-Automation_Framework\master.xml
+
+2026-02-24 18:00:43 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Browser launched and application opened
+2026-02-24 18:00:43 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Running on OS: Windows Browser: chrome
+2026-02-24 18:00:43 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Starting: TC01_LoginWithValidCredentials
+2026-02-24 18:00:43 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Open Login Page
+2026-02-24 18:00:43 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Entering username
+2026-02-24 18:00:44 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Enter Password
+2026-02-24 18:00:44 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Click Login Button
+2026-02-24 18:00:45 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Passed: TC01_LoginWithValidCredentials
+2026-02-24 18:00:45 INFO  com.bstackdemo.tests.TC01_LoginWithValidCredentials - Browser closed
+2026-02-24 18:00:49 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Browser launched and application opened
+2026-02-24 18:00:49 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Running on OS: Windows Browser: chrome
+2026-02-24 18:00:49 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Starting: TC02_LoginWithInvalidCredentials
+2026-02-24 18:00:49 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Open Login Page
+2026-02-24 18:00:49 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Enter invalid username
+2026-02-24 18:01:00 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Enter password
+2026-02-24 18:01:00 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Click on Login Button
+2026-02-24 18:01:00 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Passed: TC02_LoginWithInvalidCredentials
+2026-02-24 18:01:01 INFO  com.bstackdemo.tests.TC02_LoginWithInvalidCredentials - Browser closed
+2026-02-24 18:01:05 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Browser launched and application opened
+2026-02-24 18:01:05 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Running on OS: Windows Browser: chrome
+2026-02-24 18:01:05 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Starting: TC03_LoginWithEmptyUsername
+2026-02-24 18:01:05 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Open Login Page
+2026-02-24 18:01:05 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Enter password
+2026-02-24 18:01:05 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Click on Login Button
+2026-02-24 18:01:06 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Passed: TC03_LoginWithEmptyUsername
+2026-02-24 18:01:06 INFO  com.bstackdemo.tests.TC03_LoginWithEmptyUsername - Browser closed
+2026-02-24 18:01:10 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Browser launched and application opened
+2026-02-24 18:01:10 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Running on OS: Windows Browser: chrome
+2026-02-24 18:01:10 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Starting: TC04_AddSingleItemToCart
+2026-02-24 18:01:10 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Open Login Page
+2026-02-24 18:01:10 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Enter username
+2026-02-24 18:01:11 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Enter Password
+2026-02-24 18:01:11 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Click on Login button
+2026-02-24 18:01:11 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Add product
+2026-02-24 18:01:11 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Passed: TC04_AddSingleItemToCart
+2026-02-24 18:01:12 INFO  com.bstackdemo.tests.TC04_AddSingleItemToCart - Browser closed
+2026-02-24 18:01:16 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Browser launched and application opened
+2026-02-24 18:01:16 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Running on OS: Windows Browser: chrome
+2026-02-24 18:01:16 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Starting: TC05_AddMultipleItemToCart
+2026-02-24 18:01:16 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Open Login Page
+2026-02-24 18:01:16 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Enter username 
+2026-02-24 18:01:16 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Enter password
+2026-02-24 18:01:16 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Click on Login Button
+2026-02-24 18:01:17 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Open Product Page
+2026-02-24 18:01:17 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Add Multiple products
+2026-02-24 18:01:19 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Browser closed
+2026-02-24 18:01:23 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Browser launched and application opened
+2026-02-24 18:01:23 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Running on OS: Windows Browser: chrome
+2026-02-24 18:01:23 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Starting: TC07_PlaceOrderWithValidDetails
+2026-02-24 18:01:23 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Open Login Page
+2026-02-24 18:01:23 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Enter username
+2026-02-24 18:01:23 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Enter password
+2026-02-24 18:01:23 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Click on Login Button
+2026-02-24 18:01:24 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Open Product Page
+2026-02-24 18:01:24 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Add product
+2026-02-24 18:01:24 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Open Cart Page
+2026-02-24 18:01:24 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Click on Checkout
+2026-02-24 18:01:24 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Fill customer details
+2026-02-24 18:01:25 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Click on PlaceOrder
+2026-02-24 18:01:26 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Passed: TC07_PlaceOrderWithValidDetails
+2026-02-24 18:01:26 INFO  com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails - Browser closed
+2026-02-24 18:01:30 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Browser launched and application opened
+2026-02-24 18:01:30 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Running on OS: Windows Browser: chrome
+2026-02-24 18:01:30 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Staring: TC08_CheckoutFlowWithoutAddingItem
+2026-02-24 18:01:30 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Open Login Page
+2026-02-24 18:01:30 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Enter username
+2026-02-24 18:01:30 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Enter password
+2026-02-24 18:01:31 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Click on Login Button
+2026-02-24 18:01:31 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Open Cart Page
+2026-02-24 18:01:32 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Validating cart count is zero
+2026-02-24 18:01:32 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Passed: TC08_CheckoutFlowWithoutAddingItem
+2026-02-24 18:01:32 INFO  com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem - Browser closed
+2026-02-24 18:03:03 INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Dell\eclipse-workspace\Bstackdemo-Automation_Framework\master.xml
+
+2026-02-24 18:03:08 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Browser launched and application opened
+2026-02-24 18:03:08 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Running on OS: Windows Browser: chrome
+2026-02-24 18:03:08 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Starting: TC05_AddMultipleItemToCart
+2026-02-24 18:03:08 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Open Login Page
+2026-02-24 18:03:08 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Enter username 
+2026-02-24 18:03:09 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Enter password
+2026-02-24 18:03:09 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Click on Login Button
+2026-02-24 18:03:09 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Open Product Page
+2026-02-24 18:03:09 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Add Multiple products
+2026-02-24 18:03:10 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Open Cart Page
+2026-02-24 18:03:11 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Count products
+2026-02-24 18:03:11 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Passed: TC05_AddMultipleItemToCart
+2026-02-24 18:03:11 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Browser closed
+2026-02-24 18:48:50 INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Dell\eclipse-workspace\Bstackdemo-Automation_Framework\master.xml
+
+2026-02-24 18:48:57 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Browser launched and application opened
+2026-02-24 18:48:57 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Running on OS: Windows Browser: chrome
+2026-02-24 18:48:57 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Starting: TC06_RemoveItemFromCart
+2026-02-24 18:48:57 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Open Login Page
+2026-02-24 18:48:57 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Enter username
+2026-02-24 18:48:58 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Enter password
+2026-02-24 18:48:58 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Click on Login Button
+2026-02-24 18:48:58 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Open Product Page
+2026-02-24 18:48:58 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Add multiple products
+2026-02-24 18:49:00 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Open Cart Page
+2026-02-24 18:49:00 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Remove selected product
+2026-02-24 18:49:02 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Browser closed
+2026-02-24 19:11:26 INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Dell\eclipse-workspace\Bstackdemo-Automation_Framework\master.xml
+
+2026-02-24 19:11:32 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Browser launched and application opened
+2026-02-24 19:11:32 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Running on OS: Windows Browser: chrome
+2026-02-24 19:11:32 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Starting: TC05_AddMultipleItemToCart
+2026-02-24 19:11:32 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Open Login Page
+2026-02-24 19:11:32 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Enter username 
+2026-02-24 19:11:33 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Enter password
+2026-02-24 19:11:33 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Click on Login Button
+2026-02-24 19:11:33 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Open Product Page
+2026-02-24 19:11:33 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Add Multiple products
+2026-02-24 19:11:35 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Open Cart Page
+2026-02-24 19:11:36 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Count products
+2026-02-24 19:11:36 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Passed: TC05_AddMultipleItemToCart
+2026-02-24 19:11:36 INFO  com.bstackdemo.tests.TC05_AddMultipleItemToCart - Browser closed
+2026-02-24 19:11:40 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Browser launched and application opened
+2026-02-24 19:11:40 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Running on OS: Windows Browser: chrome
+2026-02-24 19:11:40 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Starting: TC06_RemoveItemFromCart
+2026-02-24 19:11:40 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Open Login Page
+2026-02-24 19:11:41 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Enter username
+2026-02-24 19:11:41 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Enter password
+2026-02-24 19:11:42 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Click on Login Button
+2026-02-24 19:11:42 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Open Product Page
+2026-02-24 19:11:42 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Add multiple products
+2026-02-24 19:11:43 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Open Cart Page
+2026-02-24 19:11:44 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Remove selected product
+2026-02-24 19:11:45 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Browser closed
