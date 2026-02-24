@@ -427,3 +427,32 @@
 2026-02-24 19:11:43 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Open Cart Page
 2026-02-24 19:11:44 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Remove selected product
 2026-02-24 19:11:45 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Browser closed
+2026-02-24 20:25:59 INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Dell\eclipse-workspace\Bstackdemo-Automation_Framework\master.xml
+
+2026-02-24 20:26:06 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Browser launched and application opened
+2026-02-24 20:26:06 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Running on OS: Windows Browser: chrome
+2026-02-24 20:26:06 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Starting: TC06_RemoveItemFromCart
+2026-02-24 20:26:06 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Open Login Page
+2026-02-24 20:26:06 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Enter username
+2026-02-24 20:26:06 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Enter password
+2026-02-24 20:26:07 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Click on Login Button
+2026-02-24 20:26:07 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Open Product Page
+2026-02-24 20:26:07 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Add multiple products
+2026-02-24 20:26:09 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Browser closed
+2026-02-24 20:30:59 INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Dell\eclipse-workspace\Bstackdemo-Automation_Framework\master.xml
+
+2026-02-24 20:31:05 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Browser launched and application opened
+2026-02-24 20:31:05 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Running on OS: Windows Browser: chrome
+2026-02-24 20:31:05 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Starting: TC06_RemoveItemFromCart
+2026-02-24 20:31:05 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Open Login Page
+2026-02-24 20:31:05 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Enter username
+2026-02-24 20:31:06 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Enter password
+2026-02-24 20:31:06 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Click on Login Button
+2026-02-24 20:31:07 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Open Product Page
+2026-02-24 20:31:07 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Add multiple products
+2026-02-24 20:31:08 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Open Cart Page
+2026-02-24 20:31:08 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Remove selected product
+2026-02-24 20:31:09 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Passed: Starting: TC06_RemoveItemFromCart
+2026-02-24 20:31:09 INFO  com.bstackdemo.tests.TC06_RemoveItemFromCart - Browser closed

@@ -48,7 +48,8 @@ public class CartPage extends BasePage {
 
 	public void removeProduct(String productName) {
 
-		WebElement removeBtn = driver.findElement(By.xpath("//p[text()='"+productName+"']/following::button[1]"));
+		WebElement removeBtn = 
+		driver.findElement(By.xpath("//div[contains(@class,'shelf-item')][.//p[@class='title' and normalize-space()='"+productName+"']]//div[contains(@class,'shelf-item__del')]"));
 		wait.waitForClickable(removeBtn).click();
 	}
 

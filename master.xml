@@ -16,8 +16,8 @@
 	<!--  		<class name="com.bstackdemo.tests.TC02_LoginWithInvalidCredentials"></class> -->
 	<!--  		<class name="com.bstackdemo.tests.TC03_LoginWithEmptyUsername"></class> -->
 	<!--    		<class name="com.bstackdemo.tests.TC04_AddSingleItemToCart"></class> -->
-	  		<class name="com.bstackdemo.tests.TC05_AddMultipleItemToCart"></class> 
-	        <class name="com.bstackdemo.tests.TC06_RemoveItemFromCart"></class> 
+	<!--   		<class name="com.bstackdemo.tests.TC05_AddMultipleItemToCart"></class> -->
+	            <class name="com.bstackdemo.tests.TC06_RemoveItemFromCart"></class> 
 	<!--         <class name="com.bstackdemo.tests.TC07_PlaceOrderWithValidDetails"></class> -->
 	<!--         <class name="com.bstackdemo.tests.TC08_CheckoutFlowWithoutAddingItem"></class> -->
 	
